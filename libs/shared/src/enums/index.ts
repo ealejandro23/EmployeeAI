@@ -1,0 +1,125 @@
+export enum UserRole {
+  OWNER = 'OWNER',
+  ADMIN = 'ADMIN',
+  MANAGER = 'MANAGER',
+  MEMBER = 'MEMBER',
+  VIEWER = 'VIEWER',
+}
+
+export enum ConversationChannel {
+  WHATSAPP = 'WHATSAPP',
+  WEBCHAT = 'WEBCHAT',
+  VOICE = 'VOICE',
+  EMAIL = 'EMAIL',
+  SMS = 'SMS',
+  API = 'API',
+}
+
+export enum ConversationStatus {
+  OPEN = 'OPEN',
+  WAITING = 'WAITING',
+  AI_HANDLING = 'AI_HANDLING',
+  HUMAN_HANDLING = 'HUMAN_HANDLING',
+  TRANSFERRED = 'TRANSFERRED',
+  RESOLVED = 'RESOLVED',
+  CLOSED = 'CLOSED',
+}
+
+export enum SenderType {
+  AI = 'AI',
+  HUMAN = 'HUMAN',
+  CUSTOMER = 'CUSTOMER',
+  SYSTEM = 'SYSTEM',
+}
+
+export enum MessageType {
+  TEXT = 'TEXT',
+  IMAGE = 'IMAGE',
+  AUDIO = 'AUDIO',
+  VIDEO = 'VIDEO',
+  DOCUMENT = 'DOCUMENT',
+  LOCATION = 'LOCATION',
+  CONTACT = 'CONTACT',
+  TEMPLATE = 'TEMPLATE',
+  INTERACTIVE = 'INTERACTIVE',
+  STICKER = 'STICKER',
+}
+
+export enum CustomerStage {
+  LEAD = 'LEAD',
+  PROSPECT = 'PROSPECT',
+  QUALIFIED = 'QUALIFIED',
+  PROPOSAL = 'PROPOSAL',
+  NEGOTIATION = 'NEGOTIATION',
+  WON = 'WON',
+  LOST = 'LOST',
+  INACTIVE = 'INACTIVE',
+}
+
+export enum AppointmentStatus {
+  SCHEDULED = 'SCHEDULED',
+  CONFIRMED = 'CONFIRMED',
+  CANCELLED = 'CANCELLED',
+  COMPLETED = 'COMPLETED',
+  NO_SHOW = 'NO_SHOW',
+  RESCHEDULED = 'RESCHEDULED',
+}
+
+export enum QuoteStatus {
+  DRAFT = 'DRAFT',
+  SENT = 'SENT',
+  VIEWED = 'VIEWED',
+  ACCEPTED = 'ACCEPTED',
+  REJECTED = 'REJECTED',
+  EXPIRED = 'EXPIRED',
+}
+
+export enum IntegrationType {
+  WHATSAPP = 'WHATSAPP',
+  GOOGLE_CALENDAR = 'GOOGLE_CALENDAR',
+  OUTLOOK_CALENDAR = 'OUTLOOK_CALENDAR',
+  STRIPE = 'STRIPE',
+  SMTP = 'SMTP',
+  TWILIO = 'TWILIO',
+  WEBHOOK = 'WEBHOOK',
+}
+
+export enum NotificationType {
+  INFO = 'INFO',
+  WARNING = 'WARNING',
+  ERROR = 'ERROR',
+  SUCCESS = 'SUCCESS',
+  CONVERSATION = 'CONVERSATION',
+  APPOINTMENT = 'APPOINTMENT',
+  QUOTE = 'QUOTE',
+  SYSTEM = 'SYSTEM',
+}
+
+export enum SubscriptionStatus {
+  ACTIVE = 'ACTIVE',
+  PAST_DUE = 'PAST_DUE',
+  CANCELED = 'CANCELED',
+  TRIALING = 'TRIALING',
+}
+
+export enum KnowledgeStatus {
+  PENDING = 'PENDING',
+  PROCESSING = 'PROCESSING',
+  INDEXED = 'INDEXED',
+  FAILED = 'FAILED',
+}
+
+export enum FollowUpStatus {
+  PENDING = 'PENDING',
+  SENT = 'SENT',
+  COMPLETED = 'COMPLETED',
+  CANCELLED = 'CANCELLED',
+  FAILED = 'FAILED',
+}
+
+export enum InvitationStatus {
+  PENDING = 'PENDING',
+  ACCEPTED = 'ACCEPTED',
+  EXPIRED = 'EXPIRED',
+  REVOKED = 'REVOKED',
+}

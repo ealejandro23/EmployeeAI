@@ -1,0 +1,55 @@
+services:
+  # ── Backend API ─────────────────────────────────────
+  - type: web
+    name: ai-employee-api
+    runtime: node
+    plan: starter
+    rootDir: backend
+    buildCommand: npm install && npx prisma generate && npm run build
+    startCommand: npx prisma migrate deploy && node dist/main
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 15m
+      - key: JWT_REFRESH_EXPIRES_IN
+        value: 7d
+      - key: CORS_ORIGIN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: WHATSAPP_APP_SECRET
+        sync: false
+      - key: WHATSAPP_VERIFY_TOKEN
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+
+  # ── Frontend ────────────────────────────────────────
+  # Frontend is deployed on Vercel (not Render)
+  # Configure Vercel project to point to this repo with:
+  #   - Root Directory: frontend
+  #   - Build Command: npm run build
+  #   - Output Directory: .next
+
+  # ── Optional: PostgreSQL (if not using Neon) ────────
+  # - type: postgres
+  #   name: ai-employee-db
+  #   plan: starter
+  #   database: ai_employee
+  #   user: ai_employee
+
+  # ── Optional: Redis (if not using Upstash) ─────────
+  # - type: redis
+  #   name: ai-employee-redis
+  #   plan: starter
+  #   ipAllowList: []
